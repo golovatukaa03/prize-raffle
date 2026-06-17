@@ -1,0 +1,19 @@
+{
+  "name": "prize-raffle",
+  "version": "1.0.0",
+  "description": "Система для розыгрыша призов (CLI на Node.js)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "raffle",
+    "cli",
+    "prize",
+    "roulette"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
